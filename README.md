@@ -1,88 +1,61 @@
-# Zachary Zeisler — Personal Website
+# Zach Zeisler: personal website
 
-The academic website of **Zachary R. Zeisler, PhD**, a systems neuroscientist studying the structural and functional organization of frontal and limbic circuits that support advanced cognition in primates.
+The academic website of **Zach Zeisler, PhD**, a systems neuroscientist studying how cognitive and limbic inputs shape the neural activity that generates movement. Served at [zachzeisler.com](https://zachzeisler.com/) by GitHub Pages.
 
-## Purpose
+Primary audience: neuroscience colleagues, collaborators, students, and reviewers.
 
-This site documents ongoing and published research on:
-- Comparative neuroanatomy of amygdala–frontal circuits (mice, macaques, humans)
-- Circuit physiology of reward learning in behaving macaques
-- Population dynamics and intrinsic timescales across species
+## Pages
 
-Primary audience: neuroscience colleagues, students, collaborators, and reviewers in the primate systems-neuroscience community.
+| File | Contents |
+|---|---|
+| `index.html` | Name, appointment and research statement; About; Research; Selected work; Experience; Recognition; Contact |
+| `publications.html` | All publications, newest first, with a one-line summary and DOI / PubMed links |
+| `talks.html` | Selected talks and posters |
+| `cv.html` | Web CV. Prints cleanly to paper or PDF; the authoritative CV is `Zeisler CV.pdf` |
 
-## Sections
+## Design: "Offprint"
 
-1. **Hero** — Name, research focus, affiliation, links to CV and academic profiles
-2. **About** — Research interests and brief biography
-3. **Recognition** — Cajal Club Krieg Cortical Scholar Award (2025)
-4. **Research** — Three thematic threads spanning PhD and postdoctoral work
-5. **Publications** — Peer-reviewed papers and invited book chapters
-6. **Invited Talks & Selected Presentations** — Conference and departmental talks
-7. **Appointments** — Current postdoctoral position, PhD, and undergraduate training
-8. **Teaching, Mentoring & Outreach** — TA, mentorship, and STEM-advocacy service
-9. **Contact** — Email and academic profile links
+The site is set like a typeset paper, not a marketing page.
 
-## Design Choices
+- **Layout.** Three columns: a hanging label on the left (section name, or the date on list pages), one text column of about 73 characters, and a right margin for links and pictures. Below 820px the columns stack.
+- **Type.** STIX Two Text for everything that is read; it is the typeface scientific publishers built for their journals. Libre Franklin for labels, dates and captions. Both are self-hosted from `assets/fonts/` (SIL OFL 1.1, licences alongside), so the site makes no third-party requests.
+- **Colour.** Near-white paper, near-black ink, and one link blue (`#2a5599`) taken from the cluster dividers in the 2023 *Neuron* figure and darkened to pass contrast. Light only.
+- **Figures.** Shown at column width; each links to its full-size image. White in a figure multiplies into the page, so plots sit on the paper without a box.
+- **Motion and scripts.** None. `site.js` only keeps the footer year current; every page is complete without it.
 
-### Dark Theme
-- **Background**: Deep near-black (`#050508`) for a clean, low-glare academic reading experience
-- **Cards**: Slightly elevated dark (`#0a0a10`) with subtle borders
-- **Text**: High contrast white primary text with muted secondary text
+Things deliberately left out: section numbers, kickers above headings, monospace labels, scroll-triggered reveals, progress bars, call-to-action buttons, decorative gradients.
 
-The dark theme is professional, screen-friendly, and avoids the visual heaviness of light themes for long reading sessions.
+All tokens (colours, type sizes, column widths) are custom properties at the top of `style.css`.
 
-### Bento Grid Layout
-- Sections arranged as modular "tiles" on a 12-column grid
-- Creates clear visual hierarchy without the rigidity of stacked sections
-- Each tile is self-contained and can be re-ordered without layout breakage
-- Fully responsive — collapses gracefully on tablet and mobile
+## Copy
 
-### Color Palette
-- **Primary accent**: Cyan (`#06b6d4`)
-- **Secondary accent**: Blue (`#3b82f6`)
-- **Borders**: Very subtle white transparencies for depth without harsh lines
+`COPY_DECK.md` is the record of approved wording, with a dated addendum for each later pass. House style: no em dashes; sentence case; calibrated claims. Unpublished study design stays off the site (see the disclosure rule in the October 2026 addendum).
 
-### Typography
-- **Headings**: Outfit (modern, geometric sans-serif)
-- **Body**: Inter (highly readable, designed for screens)
+## Updating
 
-Both Google Fonts are loaded via CDN for fast, consistent rendering.
-
-## Tech Stack
-
-- **HTML5** — Semantic, accessible markup
-- **CSS3** — Custom styles with CSS variables, Grid, and Flexbox
-- **JavaScript** — Minimal (mobile nav toggle only)
-- **No frameworks** — Lightweight, fast-loading static site
-- **Deployed via GitHub Pages** — Free hosting with custom domain support
+- Edit the HTML directly. The header, navigation and footer are repeated in each of the four files, so change them in all four.
+- After changing `style.css` or `site.js`, bump the `?v=` number on its `<link>` / `<script>` tag in all four files.
+- New figures: add the original to `assets/`, run `./make_images.sh` to produce the AVIF/WebP variants in `assets/gen/`, and copy an existing `<a class="plate">` block.
+- New CV: replace `Zeisler CV.pdf` and update the "Updated" line in `cv.html`.
 
 ## Deployment
 
-1. Push changes to the `main` branch
-2. GitHub Pages automatically deploys from `/ (root)`
-3. Custom domain `zachzeisler.com` configured via `CNAME`
+Push to `main`; GitHub Pages deploys from the repository root. The custom domain is set in `CNAME`.
 
-## File Structure
+## File structure
 
 ```
 /
-├── index.html              # Main page content
-├── style.css               # All styles
-├── script.js               # Mobile navigation
-├── _config.yml             # Jekyll config (for GitHub Pages)
-├── CNAME                   # Custom domain
+├── index.html, publications.html, talks.html, cv.html
+├── style.css              # All styles
+├── site.js                # Footer year only
 ├── assets/
-│   ├── headshot.jpg        # Profile photo
-│   └── cajalclub_award.jpg # Cajal Club award ceremony photo
-├── Zeisler CV.pdf          # Downloadable academic CV
-└── README.md               # This file
+│   ├── fonts/             # Self-hosted fonts and their licences
+│   ├── gen/               # Generated AVIF/WebP image variants
+│   └── …                  # Original images
+├── make_images.sh         # Regenerates assets/gen
+├── Zeisler CV.pdf         # Downloadable CV
+├── COPY_DECK.md           # Approved copy and change record
+├── CNAME, _config.yml     # GitHub Pages
+└── README.md
 ```
-
-## Updating Content
-
-- Edit `index.html` to change text content
-- Edit `style.css` to modify styling
-- Replace images in `assets/` folder
-- Update `Zeisler CV.pdf` with the latest CV version
-- Commit and push changes — deployment is automatic

@@ -286,3 +286,49 @@ Public copy names the question and the direction of influence, never the study d
 - `Zeisler CV.pdf` was replaced on 19 October 2026 with the redacted export from iCloud, now carrying the Université de Montréal appointment. Home address stays redacted; the mobile number is omitted.
 - CI2B fellowship status not reflected anywhere, pending the outcome.
 - Bluesky bio and GitHub employer field still point at Mount Sinai.
+
+---
+
+# Addendum, 3 December 2026: "Offprint" redesign and copy review
+
+Third pass. The visual direction changed from "refined dark editorial" to a light, typeset-paper layout ("Offprint": STIX Two Text and Libre Franklin, hanging section labels, one text column, links and pictures in the margin). Chosen by Zach from three mocked-up directions. The copy was reviewed in the same pass under one constraint: no information changes.
+
+Status: **implemented on the `frontend-refinements` branch.**
+
+A word-level comparison of the old and new pages was run after the rewrite. Every word of the old visible text survives except interface labels and decoration (`Home`, `Me`, `Navigate`, `Elsewhere`, the `01`–`07` section numbers), one `I`, the footer tagline, and the affiliation on the copyright line (both removed on request; see V3-013). The only words added are `these` and `lines` (bridging phrase), the visible email address, and a screen-reader label on figure links.
+
+## Wording changes
+
+| ID | File | Change | Why |
+|---|---|---|---|
+| V3-001 | all four | Page titles: `—` separator → `·` | House style: no em dashes |
+| V3-002 | `index.html` | Biography split into two paragraphs at "In 2026 I joined…" | One long block; the break falls at the move to Montréal |
+| V3-003 | `index.html` | "A single problem links the two:" → "A single problem links these two lines of work:" | "the two" had no clear antecedent. **Judgement call:** read as the reward-learning work and the sensorimotor work. Revert if it meant cognition and movement |
+| V3-004 | `index.html` | Research, first entry: "How inputs from…" → "Asking how inputs from…" | Parallel with "Mapping how…" and "Studying how…"; matches the CV wording |
+| V3-005 | `index.html` | Research, fourth entry: dropped the trailing "in macaques" | The heading "Reward learning in macaques" already says it. Past tense kept: it marks finished work |
+| V3-006 | `cv.html` | "I studied how amygdala–frontal circuits…" → "Studied how…", trailing "in macaques" dropped | Parallel with "Used…" and "Analyzed…"; species is in the heading |
+| V3-007 | `cv.html` | Award: "Awarded in 2025 for…" → "Awarded for…" | The year is in the date column |
+| V3-008 | `cv.html` | `Project SHORT — Director of Outreach` → `Director of Outreach, Project SHORT` | No em dash; same role-then-organisation order as the other entries |
+| V3-009 | `cv.html` | `MiNDS — Mentoring in Neuroscience Discovery at Sinai` → `MiNDS (Mentoring in Neuroscience Discovery at Sinai)` | No em dash |
+| V3-010 | `cv.html` | Teaching detail: "Teaching assistant for a graduate course in behavioral and cognitive neuroscience; developed…" → "Graduate course. Developed course materials and mentored graduate students." | The heading already gives the role and the course |
+| V3-011 | `cv.html` | Date label `2021 · 2022` → `2021, 2022` | Plain punctuation |
+| V3-012 | `talks.html`, `cv.html` | `“Title.” — City` → title and city on separate lines | No em dash |
+| V3-013 | all four | Footer tagline removed ("Systems neuroscience: …"), and "Université de Montréal" removed from the copyright line | Zach's decision at review, 3 December 2026. The inner pages had still carried the pre-transition tagline. The affiliation remains in the hero, Experience, the CV and the structured data |
+
+## Structural changes
+
+| ID | Change | Note |
+|---|---|---|
+| V3-S01 | Kicker "systems neuroscientist" removed from the hero | The About section opens with the same words |
+| V3-S02 | Hero buttons `View CV` / `Contact Me` → text links `Email · Google Scholar · View CV` | |
+| V3-S03 | Homepage award moved out of Experience into its own `Recognition` section | An award is not an appointment; `Recognition` is the heading the CV already uses |
+| V3-S04 | Contact: `Email Me` button → the address itself (`zachzeisler1@gmail.com`, approved in HOME-CONTACT-004) | |
+| V3-S05 | Navigation: `Home` dropped (the name links home) and `CV` added | **Reverses GLOBAL-002 and GLOBAL-005.** The three-column footer that linked the CV from every page is gone, so the CV needed a route from inner pages |
+| V3-S06 | Footer reduced to the copyright line and five profile links; `Navigate` and `Elsewhere` headings removed | |
+| V3-S07 | Section numbers `01`–`07` removed (homepage and CV) | Not a sequence |
+| V3-S08 | Publication summary now sits directly under its citation, before the figure | Reads as part of the reference, not as a figure caption |
+| V3-S09 | Figure lightbox replaced by a plain link to the full-size image | No script needed |
+
+## Untouched
+
+Every citation, author list, number, date, title, name, affiliation, URL, alt text and caption. The disclosure rule from the October addendum still holds; nothing was added about the current work.
