@@ -17,8 +17,8 @@ Primary audience: neuroscience colleagues, collaborators, students, and reviewer
 
 The site is set like a typeset paper, not a marketing page.
 
-- **Layout.** Three columns: a hanging label on the left (section name, or the date on list pages), one text column of about 73 characters, and a right margin for links and pictures. Below 820px the columns stack.
-- **Type.** STIX Two Text for everything that is read; it is the typeface scientific publishers built for their journals. Libre Franklin for labels, dates and captions. Both are self-hosted from `assets/fonts/` (SIL OFL 1.1, licences alongside), so the site makes no third-party requests.
+- **Layout.** A reading column with hanging headings or dates on the left and images or links on the right. At 64rem the homepage navigation moves above the profile and reference links move below their citations. At 46rem the section headings move above the text. See [DESIGN.md](DESIGN.md) for the layout and type scale.
+- **Type.** STIX Two Text for headings and prose. Libre Franklin for navigation, dates, captions and summaries. Both are self-hosted from `assets/fonts/` (SIL OFL 1.1, licences alongside), so the site makes no third-party requests.
 - **Colour.** Near-white paper, near-black ink, and one link blue (`#2a5599`) taken from the cluster dividers in the 2023 *Neuron* figure and darkened to pass contrast. Light only.
 - **Figures.** Shown at column width; each links to its full-size image. White in a figure multiplies into the page, so plots sit on the paper without a box.
 - **Motion and scripts.** None. `site.js` only keeps the footer year current; every page is complete without it.
@@ -33,9 +33,9 @@ All tokens (colours, type sizes, column widths) are custom properties at the top
 
 ## Updating
 
-- Edit the HTML directly. The header, navigation and footer are repeated in each of the four files, so change them in all four.
+- Edit the HTML directly. Keep the four navigation links in sync across pages. The homepage puts the profile in the header and the social links in Contact. The other pages link home from the name and put the social links in the footer.
 - After changing `style.css` or `site.js`, bump the `?v=` number on its `<link>` / `<script>` tag in all four files.
-- New figures: add the original to `assets/`, run `./make_images.sh` to produce the AVIF/WebP variants in `assets/gen/`, and copy an existing `<a class="plate">` block.
+- For new figures, add the original to `assets/`, run `./make_images.sh` to produce the AVIF/WebP variants in `assets/gen/`, and copy a matching `.plate` link. Publication figures follow the DOI and PubMed links in the article grid.
 - New CV: replace `Zeisler CV.pdf` and update the "Updated" line in `cv.html`.
 
 ## Deployment
@@ -56,6 +56,7 @@ Push to `main`; GitHub Pages deploys from the repository root. The custom domain
 ├── make_images.sh         # Regenerates assets/gen
 ├── Zeisler CV.pdf         # Downloadable CV
 ├── COPY_DECK.md           # Approved copy and change record
+├── DESIGN.md              # Layout, type and color reference
 ├── CNAME, _config.yml     # GitHub Pages
 └── README.md
 ```

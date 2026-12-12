@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preload" href="assets/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="style.css?v=7">
+    <link rel="stylesheet" href="style.css?v=8">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -42,12 +42,11 @@
     </script>
 </head>
 
-<body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+<body id="top">
+    <a class="skip-link" href="#hero-title">Skip to main content</a>
 
     <div class="wrap">
-        <header class="mast">
-            <a class="mast-name" href="index.html" aria-label="Zach Zeisler, home" aria-current="page">Zach Zeisler, PhD</a>
+        <header class="profile">
             <nav class="mast-nav" aria-label="Primary">
                 <ul>
                     <li><a href="#research">Research</a></li>
@@ -56,33 +55,33 @@
                     <li><a href="cv.html">CV</a></li>
                 </ul>
             </nav>
+
+            <div class="identity">
+                <h1 class="title" id="hero-title">Zach Zeisler<span>, PhD</span></h1>
+                <p class="affil"><span>Postdoctoral Fellow, Perich Lab</span> Université de Montréal · Mila</p>
+            </div>
+            <p class="lede">I study how cognitive and limbic inputs shape the neural activity that generates movement, and how that interaction is disrupted in disease.</p>
+            <p class="title-links">
+                <a href="mailto:zachzeisler1@gmail.com">Email</a>
+                <a href="https://scholar.google.com/citations?user=Dx2_HAkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                <a href="Zeisler%20CV.pdf" download>CV (PDF)</a>
+            </p>
+            <figure class="portrait">
+                <picture>
+                    <source type="image/avif"
+                        srcset="assets/gen/headshot-384w.avif 384w, assets/gen/headshot.avif 768w"
+                        sizes="(max-width: 40rem) 26vw, (max-width: 64rem) 24vw, 232px">
+                    <source type="image/webp"
+                        srcset="assets/gen/headshot-384w.webp 384w, assets/gen/headshot.webp 768w"
+                        sizes="(max-width: 40rem) 26vw, (max-width: 64rem) 24vw, 232px">
+                    <img src="assets/headshot.jpg" width="768" height="1024"
+                        alt="Portrait of Zach Zeisler in a lab" fetchpriority="high" decoding="async">
+                </picture>
+                <figcaption class="caption">In the lab · Icahn School of Medicine at Mount Sinai</figcaption>
+            </figure>
         </header>
 
         <main id="main-content">
-            <section class="title-block row" aria-labelledby="hero-title">
-                <div class="main">
-                    <h1 class="title" id="hero-title">Zach Zeisler, PhD</h1>
-                    <p class="affil">Postdoctoral Fellow, Perich Lab · Université de Montréal · Mila</p>
-                    <p class="lede">I study how cognitive and limbic inputs shape the neural activity that generates movement, and how that interaction is disrupted in disease.</p>
-                    <p class="title-links"><a href="mailto:zachzeisler1@gmail.com">Email</a><span aria-hidden="true">·</span><a href="https://scholar.google.com/citations?user=Dx2_HAkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a><span aria-hidden="true">·</span><a href="cv.html">View CV</a></p>
-                </div>
-                <aside class="side" aria-label="Portrait">
-                    <figure class="portrait">
-                        <picture>
-                            <source type="image/avif"
-                                srcset="assets/gen/headshot-384w.avif 384w, assets/gen/headshot.avif 768w"
-                                sizes="(max-width: 820px) 104px, 224px">
-                            <source type="image/webp"
-                                srcset="assets/gen/headshot-384w.webp 384w, assets/gen/headshot.webp 768w"
-                                sizes="(max-width: 820px) 104px, 224px">
-                            <img src="assets/headshot.jpg" width="768" height="1024"
-                                alt="Portrait of Zach Zeisler in a lab" fetchpriority="high" decoding="async">
-                        </picture>
-                        <figcaption class="caption">In the lab · Icahn School of Medicine at Mount Sinai</figcaption>
-                    </figure>
-                </aside>
-            </section>
-
             <section class="section" id="about" aria-labelledby="about-title">
                 <div class="row">
                     <h2 class="hang label" id="about-title">About</h2>
@@ -122,51 +121,60 @@
                 <article class="row">
                     <h2 class="hang label" id="selected-work-title">Selected work</h2>
                     <div class="main">
-                        <p class="cite"><strong>Zeisler</strong> ZR, London L, Janssen WG, Fredericks JM, Elorette C, Fujimoto A, Zhan H, Russ BE, Clem RL, Hof PR, Stoll FM, Rudebeck PH. Single basolateral amygdala neurons in macaques exhibit distinct connectional motifs with frontal cortex. <em>Neuron</em> 111(20), 3307–3320.e5 (2023).</p>
+                        <div class="cite">
+                            <p><strong>Zeisler</strong> ZR, London L, Janssen WG, Fredericks JM, Elorette C, Fujimoto A, Zhan H, Russ BE, Clem RL, Hof PR, Stoll FM, Rudebeck PH.</p>
+                            <h3 class="paper-title">Single basolateral amygdala neurons in macaques exhibit distinct connectional motifs with frontal cortex.</h3>
+                            <p><em>Neuron</em> 111(20), 3307–3320.e5 (2023).</p>
+                        </div>
                         <p class="gloss">Characterization of projection patterns from more than 3,000 macaque basolateral amygdala neurons, revealing structured multi-area projection motifs.</p>
-                        <a class="plate" href="assets/MAPseq%20figure.png">
-                            <span class="visually-hidden">Open at full size: </span>
-                            <picture>
-                                <source type="image/avif"
-                                    srcset="assets/gen/mapseq-figure-659w.avif 659w, assets/gen/mapseq-figure.avif 1318w"
-                                    sizes="(max-width: 820px) calc(100vw - 2.5rem), 576px">
-                                <source type="image/webp"
-                                    srcset="assets/gen/mapseq-figure-659w.webp 659w, assets/gen/mapseq-figure.webp 1318w"
-                                    sizes="(max-width: 820px) calc(100vw - 2.5rem), 576px">
-                                <img src="assets/MAPseq%20figure.png" width="1318" height="809"
-                                    alt="MAPseq figure showing macaque amygdala neuron projection patterns and branching proportions" loading="lazy" decoding="async">
-                            </picture>
-                        </a>
                     </div>
                     <p class="side refs">
-                    <a href="https://doi.org/10.1016/j.neuron.2023.09.024" target="_blank" rel="noopener noreferrer">DOI</a>
-                    <a href="https://pubmed.ncbi.nlm.nih.gov/37857091/" target="_blank" rel="noopener noreferrer">PubMed</a>
+                        <a href="https://doi.org/10.1016/j.neuron.2023.09.024" target="_blank" rel="noopener noreferrer">DOI</a>
+                        <a href="https://pubmed.ncbi.nlm.nih.gov/37857091/" target="_blank" rel="noopener noreferrer">PubMed</a>
                     </p>
+                    <a class="main plate" href="assets/MAPseq%20figure.png">
+                        <span class="visually-hidden">Open at full size: </span>
+                        <picture>
+                            <source type="image/avif"
+                                srcset="assets/gen/mapseq-figure-659w.avif 659w, assets/gen/mapseq-figure.avif 1318w"
+                                sizes="(max-width: 46rem) 92vw, (max-width: 58rem) 70vw, 632px">
+                            <source type="image/webp"
+                                srcset="assets/gen/mapseq-figure-659w.webp 659w, assets/gen/mapseq-figure.webp 1318w"
+                                sizes="(max-width: 46rem) 92vw, (max-width: 58rem) 70vw, 632px">
+                            <img src="assets/MAPseq%20figure.png" width="1318" height="809"
+                                alt="MAPseq figure showing macaque amygdala neuron projection patterns and branching proportions" loading="lazy" decoding="async">
+                        </picture>
+                    </a>
                 </article>
 
                 <article class="row">
                     <div class="main">
-                        <p class="cite"><strong>Zeisler</strong> ZR, Love M, Rutishauser U, Stoll FM, Rudebeck PH. Consistent hierarchies of single-neuron timescales in mice, macaques, and humans. <em>Journal of Neuroscience</em> 45(19), e2155242025 (2025).</p>
+                        <div class="cite">
+                            <p><strong>Zeisler</strong> ZR, Love M, Rutishauser U, Stoll FM, Rudebeck PH.</p>
+                            <h3 class="paper-title">Consistent hierarchies of single-neuron timescales in mice, macaques, and humans.</h3>
+                            <p><em>Journal of Neuroscience</em> 45(19), e2155242025 (2025).</p>
+                        </div>
                         <p class="gloss">Cross-species analysis identifying largely consistent neural timescale hierarchies across frontal and limbic regions.</p>
-                        <a class="plate" href="assets/Timescales%20figure.png">
-                            <span class="visually-hidden">Open at full size: </span>
-                            <picture>
-                                <source type="image/avif"
-                                    srcset="assets/gen/timescales-figure-559w.avif 559w, assets/gen/timescales-figure.avif 1119w"
-                                    sizes="(max-width: 820px) calc(100vw - 2.5rem), 576px">
-                                <source type="image/webp"
-                                    srcset="assets/gen/timescales-figure-559w.webp 559w, assets/gen/timescales-figure.webp 1119w"
-                                    sizes="(max-width: 820px) calc(100vw - 2.5rem), 576px">
-                                <img src="assets/Timescales%20figure.png" width="1119" height="665"
-                                    alt="Figure comparing neural timescales across mice, macaques, and humans" loading="lazy" decoding="async">
-                            </picture>
-                        </a>
                     </div>
                     <p class="side refs">
-                    <a href="https://doi.org/10.1523/JNEUROSCI.2155-24.2025" target="_blank" rel="noopener noreferrer">DOI</a>
-                    <a href="https://pubmed.ncbi.nlm.nih.gov/40180571/" target="_blank" rel="noopener noreferrer">PubMed</a>
+                        <a href="https://doi.org/10.1523/JNEUROSCI.2155-24.2025" target="_blank" rel="noopener noreferrer">DOI</a>
+                        <a href="https://pubmed.ncbi.nlm.nih.gov/40180571/" target="_blank" rel="noopener noreferrer">PubMed</a>
                     </p>
+                    <a class="main plate" href="assets/Timescales%20figure.png">
+                        <span class="visually-hidden">Open at full size: </span>
+                        <picture>
+                            <source type="image/avif"
+                                srcset="assets/gen/timescales-figure-559w.avif 559w, assets/gen/timescales-figure.avif 1119w"
+                                sizes="(max-width: 46rem) 92vw, (max-width: 58rem) 70vw, 632px">
+                            <source type="image/webp"
+                                srcset="assets/gen/timescales-figure-559w.webp 559w, assets/gen/timescales-figure.webp 1119w"
+                                sizes="(max-width: 46rem) 92vw, (max-width: 58rem) 70vw, 632px">
+                            <img src="assets/Timescales%20figure.png" width="1119" height="665"
+                                alt="Figure comparing neural timescales across mice, macaques, and humans" loading="lazy" decoding="async">
+                        </picture>
+                    </a>
                 </article>
+                <p class="row more"><a class="main" href="publications.html">All publications</a></p>
             </section>
 
             <section class="section" id="experience" aria-labelledby="experience-title">
@@ -235,13 +243,7 @@
 
         <footer class="colophon">
             <p class="legal">© <span data-year>2026</span> Zach Zeisler</p>
-            <ul aria-label="Profiles and contact">
-                <li><a href="mailto:zachzeisler1@gmail.com">Email</a></li>
-                <li><a href="https://scholar.google.com/citations?user=Dx2_HAkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Scholar</a></li>
-                <li><a href="https://github.com/DoubleZZ10" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                <li><a href="https://www.linkedin.com/in/zacharyzeisler" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                <li><a href="https://orcid.org/0000-0003-1371-497X" target="_blank" rel="noopener noreferrer">ORCID</a></li>
-            </ul>
+            <a href="#top">Back to top</a>
         </footer>
     </div>
 

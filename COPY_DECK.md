@@ -332,3 +332,12 @@ A word-level comparison of the old and new pages was run after the rewrite. Ever
 ## Untouched
 
 Every citation, author list, number, date, title, name, affiliation, URL, alt text and caption. The disclosure rule from the October addendum still holds; nothing was added about the current work.
+
+---
+
+## 12 December 2026 · Responsive layout
+
+- The homepage displays the name once. A line break separates the appointment from the university and Mila. On phones the portrait caption remains available to screen readers.
+- The profile link “CV (PDF)” downloads the same file as “Download CV (PDF)” in Contact. The navigation link “CV” still opens the web CV.
+- “All publications” follows Selected work. Paper titles are headings within the references. The author order, citation text, summaries and research prose are unchanged.
+- Every footer includes “Back to top”. The homepage lists profile links once in Contact.
