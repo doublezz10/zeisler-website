@@ -40,7 +40,7 @@ All tokens (colours, type sizes, column widths) are custom properties at the top
 
 ## Deployment
 
-Push to `main`; GitHub Pages deploys from the repository root. The custom domain is set in `CNAME`.
+Push to `main`; GitHub Pages deploys from the repository root. The custom domain is set in `CNAME`. Every file is published unless `_config.yml` excludes it, so add new working documents to that list.
 
 ## File structure
 
@@ -57,6 +57,7 @@ Push to `main`; GitHub Pages deploys from the repository root. The custom domain
 ├── Zeisler CV.pdf         # Downloadable CV
 ├── COPY_DECK.md           # Approved copy and change record
 ├── DESIGN.md              # Layout, type and color reference
+├── AGENTS.md              # Instructions for coding agents
 ├── CNAME, _config.yml     # GitHub Pages
 └── README.md
 ```

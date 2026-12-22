@@ -5,6 +5,10 @@ theme: minima
 # Disable Jekyll processing for plain HTML/CSS/JS
 plugins: []
 
-# Exclude large/sensitive files from processing
+# Working files that are in the repository but not on the site
 exclude:
-  - sync_website.sh
+  - AGENTS.md
+  - COPY_DECK.md
+  - DESIGN.md
+  - README.md
+  - make_images.sh
